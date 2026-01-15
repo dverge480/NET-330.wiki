@@ -17,15 +17,6 @@ PuTTY (terminal emulator)
 
 ### Guide
 
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Network | Subnet
--- | --
 Foster | 192.168.3.0 /24
 Skiff | 192.168.1.0 /24
 
-</body></html><!--EndFragment-->
-</body>
-</html>
