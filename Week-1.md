@@ -66,3 +66,93 @@ Click Open.
 
 Press Enter to access the router CLI.
 
+
+#### Step 4: Assign IP Addresses to Router Interfaces
+
+From the router CLI:
+
+enable
+configure terminal
+
+
+Assign IP addresses to FastEthernet interfaces:
+
+interface FastEthernet0/0
+ip address 192.168.3.1 255.255.255.0
+no shutdown
+exit
+
+interface FastEthernet0/1
+ip address 192.168.1.1 255.255.255.0
+no shutdown
+exit
+
+Booting Kali Linux on Workstations
+####Step 5: Boot to Kali Linux
+
+Insert the Kali Linux USB thumbdrive into a powered-off workstation.
+
+Power on the workstation and press F10 during the splash screen.
+
+From the Boot Menu, select UEFI Vendor Product Code 2.
+
+Choose Live System (amd64).
+
+Log in if prompted:
+
+Username: kali
+
+Password: kali
+
+End Device Configuration
+#### Step 6: Configure Laptop IP (Foster Network)
+
+Example:
+
+IP Address: 192.168.3.10
+
+Subnet Mask: 255.255.255.0
+
+Default Gateway: 192.168.3.1
+
+#### Step 7: Configure Server IP (Skiff Network)
+
+Example:
+
+IP Address: 192.168.1.10
+
+Subnet Mask: 255.255.255.0
+
+Default Gateway: 192.168.1.1
+
+Connectivity Testing
+#### Step 8: Ping Test
+
+From the Laptop, open a terminal and ping the server:
+
+ping 192.168.1.10
+
+
+Verify successful replies.
+
+Take a screenshot showing successful ping results.
+
+Saving Router Configuration
+#### Step 9: Save Configuration to NVRAM
+
+Return to Real-Time mode.
+
+From the router Config Tab, select Save NVRAM
+(or from CLI:)
+
+copy running-config startup-config
+
+#### Step 10: Power Cycle Router
+
+Power off the router using the power button.
+
+Power the router back on.
+
+Verify interface IP addresses are still configured:
+
+show ip interface brief
