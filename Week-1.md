@@ -1,5 +1,7 @@
 ### Hardware Lab
 
+**Make sure to test the functionality of equipment
+
 Cisco 1841 Router
 
 2960 Switches (may be substituted with small Netgear switches)
