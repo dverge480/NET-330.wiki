@@ -48,3 +48,32 @@ east-esw-02 (config)# interface range FastEthernet0/21-24
 east-esw-02 (config-if-range)# switchport access vlan 130 
 east-esw-02 (config-if-range)# exit 
 
+
+<img width="874" height="396" alt="image" src="https://github.com/user-attachments/assets/5e806625-1013-4f0d-a277-af7d84369dcd" />
+
+
+
+
+
+east-csw-01>enable 
+east-csw-01#configure terminal 
+east-csw-01 (config)#vlan 100 
+east-csw-01 (config-vlan)#name FacStaff 
+east-csw-01 (config-vlan)#vlan 110 
+east-csw-01 (config-vlan)#name Student 
+east-csw-01 (config-vlan)#vlan 130 
+east-csw-01 (config-vlan)#name StuLab1 
+east-csw-01 (config-vlan)#vlan 140 
+east-csw-01 (config-vlan)#name StuLab2 
+east-csw-01 (config-vlan)#end 
+
+
+east-csw-01#configure terminal 
+east-csw-01 (config)#interface FastEthernet0/1 
+east-csw-01 (config-if)#switchport trunk encapsulation dot1q 
+east-csw-01 (config-if)#switchport mode trunk 
+east-csw-01 (config-if)#switchport trunk allowed vlan add 100 
+east-csw-01 (config-if)#switchport trunk allowed vlan add 110 
+east-csw-01 (config-if)#switchport trunk allowed vlan add 130 
+east-csw-01 (config-if)#switchport trunk allowed vlan add 140 
+
