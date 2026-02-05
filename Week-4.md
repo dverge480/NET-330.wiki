@@ -30,3 +30,18 @@ enable
 configure terminal
 hostname West-MLS
 ip routing
+
+
+
+#### Create VLANs
+```text
+vlan 100
+ name West-Clinic
+exit
+
+vlan 110
+ name West-Admin
+exit
+
+
+
