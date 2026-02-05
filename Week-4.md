@@ -57,7 +57,7 @@ interface fastethernet 0/2
  switchport trunk allowed vlan 100,110
 exit
 
-####North-West Access Switch Configuration (Clinic)
+#### North-West Access Switch Configuration (Clinic)
 Set Hostname and Create VLANs
 
 enable
@@ -72,7 +72,7 @@ vlan 110
  name West-Admin
 exit
 
-####Configure Access Port for Clinic PC
+#### Configure Access Port for Clinic PC
 
 interface fastethernet 0/3
  switchport mode access
@@ -80,7 +80,7 @@ interface fastethernet 0/3
  no shutdown
 exit
 
-####Configure Trunk Port to MLS
+#### Configure Trunk Port to MLS
 
 interface fastethernet 0/1
  switchport mode trunk
@@ -88,7 +88,7 @@ interface fastethernet 0/1
 exit
 
 
-####South-West Access Switch Configuration (Admin)
+#### South-West Access Switch Configuration (Admin)
 Set Hostname and Create VLANs
 
 hostname South-West-Wing-SW
@@ -97,7 +97,7 @@ vlan 100
 vlan 110
 
 
-####Configure Access Port for Admin PC
+#### Configure Access Port for Admin PC
 
 interface fastethernet 0/3
  switchport mode access
@@ -106,7 +106,7 @@ interface fastethernet 0/3
 exit
 
 
-####Configure Trunk Port to MLS
+#### Configure Trunk Port to MLS
 
 interface fastethernet 0/1
  switch
