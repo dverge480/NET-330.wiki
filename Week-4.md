@@ -25,11 +25,26 @@ The objective of this lab was to configure the **West network only**, consisting
 ### Multilayer Switch Configuration (West-MLS)
 
 #### Enable Routing and Set Hostname
-```text
+
 enable
 configure terminal
 hostname West-MLS
 ip routing
-```text
+
+
+#### Configure VLAN Interfaces (SVIs)
+
+interface vlan 100
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+exit
+
+interface vlan 110
+ ip address 192.168.11.1 255.255.255.0
+ no shutdown
+exit
+
+
+
 
 
