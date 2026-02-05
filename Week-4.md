@@ -33,7 +33,8 @@ ip routing
 
 
 
-#### Create VLANs
+## Create VLANs
+
 ```text
 vlan 100
  name West-Clinic
