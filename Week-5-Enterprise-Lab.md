@@ -220,3 +220,5 @@ Start IP address -the first IP that you want to assign
 Subnet Mask for that VLAN- get this correct!
 Maximum Users - set this close to the requirements in your Subnet Table
 TFTP leave at 0.0.0.0
+
+
