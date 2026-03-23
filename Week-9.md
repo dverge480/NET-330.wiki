@@ -61,26 +61,3 @@ router ospf 10
 network 172.16.5.0 0.0.0.255 area 0
 network 172.16.6.0 0.0.0.255 area 0
 network 172.16.10.0 0.0.0.255 area 0
-Pages 19
-Find a page or section…
-[Home](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki)
-[Build a Network Challenge](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Build-a-Network-Challenge)
-[Lab Introduction](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Build-a-Network-Challenge#lab-introduction)
-[Starting File Diagram](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Build-a-Network-Challenge#starting-file-diagram)
-[Configurations](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Build-a-Network-Challenge#configurations)
-[Build a Network Challenge: Adding BGP](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Build-a-Network-Challenge:-Adding-BGP)
-[Cisco Access List Assignment in PT](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Cisco-Access-List-Assignment-in-PT)
-[DHCP Server in Packet Tracer](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/DHCP-Server-in-Packet-Tracer)
-[HP Load Balancing with VMs](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/HP-Load-Balancing-with-VMs)
-[IPSEC in PT](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/IPSEC-in-PT)
-[IPv6 Application in PT](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/IPv6-Application-in-PT)
-[NAT Champlain Example Lab](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/NAT-Champlain-Example-Lab)
-[NAT Configuration PAT](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/NAT-Configuration---PAT)
-[NAT Configuration Static NAT](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/NAT-Configuration---Static-NAT)
-[OSPF Authentication PT Lab](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/OSPF-Authentication-PT-Lab)
-[OSPF Notes](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/OSPF-Notes)
-[OSPF PT Lab](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/OSPF-PT-Lab)
-[Packet Tracer Review Lab](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Packet-Tracer-Review-Lab)
-Clone this wiki locally
-https://github.com/savannahc502/SavC-TechJournal-NET330.wiki.git
-Footer
