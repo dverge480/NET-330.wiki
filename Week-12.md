@@ -45,43 +45,13 @@ ipv6 address 1800:2200:185::/64 eui-64
 ipv6 unicast-routing
 interface FastEthernet 0/0
 ipv6 rip process1 enable
-# Exit config mode and run show ipv6 interface brief
+Exit config mode and run show ipv6 interface brief
 Finally, make sure to go to Desktop-IP configuration and click Auto-Config under IPv6 for both the Champlain & Middlebury Hosts.
 
 IPv6 Route
 Output from "show ipv6 route" command on all 3 routers
 
-image
-
-image
-
-image
 
 Successful ping on IPv6 Addresses
 
-image
 
-Pages 19
-Find a page or section…
-[Home](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki)
-[Build a Network Challenge](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Build-a-Network-Challenge)
-[Build a Network Challenge: Adding BGP](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Build-a-Network-Challenge:-Adding-BGP)
-[Cisco Access List Assignment in PT](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Cisco-Access-List-Assignment-in-PT)
-[DHCP Server in Packet Tracer](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/DHCP-Server-in-Packet-Tracer)
-[HP Load Balancing with VMs](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/HP-Load-Balancing-with-VMs)
-[IPSEC in PT](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/IPSEC-in-PT)
-[IPv6 Application in PT](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/IPv6-Application-in-PT)
-[Lab Goal](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/IPv6-Application-in-PT#lab-goal)
-[Lab Diagram](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/IPv6-Application-in-PT#lab-diagram)
-[Configurations](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/IPv6-Application-in-PT#configurations)
-[IPv6 Route](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/IPv6-Application-in-PT#ipv6-route)
-[NAT Champlain Example Lab](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/NAT-Champlain-Example-Lab)
-[NAT Configuration PAT](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/NAT-Configuration---PAT)
-[NAT Configuration Static NAT](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/NAT-Configuration---Static-NAT)
-[OSPF Authentication PT Lab](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/OSPF-Authentication-PT-Lab)
-[OSPF Notes](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/OSPF-Notes)
-[OSPF PT Lab](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/OSPF-PT-Lab)
-[Packet Tracer Review Lab](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Packet-Tracer-Review-Lab)
-Clone this wiki locally
-https://github.com/savannahc502/SavC-TechJournal-NET330.wiki.git
-Footer
